@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: #020617;
+  color: #e2e8f0;
+}
+
+/* LAYOUT */
+.layout {
+  display: flex;
+}
+
+/* SIDEBAR */
+aside {
+  width: 240px;
+  height: 100vh;
+  background: #020617;
+  border-right: 1px solid #1e293b;
+  padding: 25px;
+}
+
+aside h2 {
+  margin-bottom: 20px;
+}
+
+aside a {
+  display: block;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #94a3b8;
+}
+
+aside a:hover {
+  background: #1e293b;
+  color: white;
+}
+
+/* MAIN */
+main {
+  flex: 1;
+  padding: 30px;
+}
+
+/* HEADER */
+header h1 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1e293b, #020617);
+  border: 1px solid #1e293b;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card p {
+  color: #94a3b8;
+}
+
+.card h2 {
+  margin-top: 10px;
+}
+
+/* CORES */
+.saldo { border-left: 4px solid #3b82f6; }
+.receita { border-left: 4px solid #16a34a; }
+.despesa { border-left: 4px solid #dc2626; }
+
+/* TRANSAÇÕES */
+.transacoes h2 {
+  margin-bottom: 15px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  padding: 15px;
+  border-radius: 10px;
+  background: #1e293b;
+  display: flex;
+  justify-content: space-between;
+}
+
+.item span {
+  color: #94a3b8;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside>
+    <h2>Finanças</h2>
+
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Receitas</a>
+      <a href="#">Despesas</a>
+      <a href="#" onclick="logout()">Sair</a>
+    </nav>
+  </aside>
+
+  <!-- CONTEÚDO -->
+  <main>
+
+    <header>
+      <h1>Visão Geral</h1>
+    </header>
+
+    <!-- CARDS -->
+    <section class="cards">
+
+      <div class="card saldo">
+        <p>Saldo</p>
+        <h2 id="saldo">R$ 0,00</h2>
+      </div>
+
+      <div class="card receita">
+        <p>Receitas</p>
+        <h2 id="receitas">R$ 0,00</h2>
+      </div>
+
+      <div class="card despesa">
+        <p>Despesas</p>
+        <h2 id="despesas">R$ 0,00</h2>
+      </div>
+
+    </section>
+
+    <!-- TRANSAÇÕES -->
+    <section class="transacoes">
+
+      <h2>Últimas movimentações</h2>
+
+      <div class="lista" id="lista-transacoes">
+        <!-- JS vai preencher -->
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
